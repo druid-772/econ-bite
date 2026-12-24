@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-24T10:57:44.424623+00:00",
+  "updated_at": "2026-12-24T22:51:28.602481+00:00",
   "items": [
+    {
+      "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
+      "url": "https://www.yna.co.kr/view/AKR20261224158800008",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-25T07:05:00+09:00",
+      "description": "(서울=연합뉴스) 김유아 기자 = 올 하반기 내림세였던 리튬 관련주가 내년 반등을 모색할 것이란 전망이 하나둘 나온다.",
+      "verified_feed": true
+    },
+    {
+      "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
+      "url": "https://www.yna.co.kr/view/AKR20261224132900030",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-25T07:00:03+09:00",
+      "description": "(서울=연합뉴스) 조민정 기자 = 가족이나 연인을 챙기던 크리스마스 선물 공식이 바뀌고 있다.",
+      "verified_feed": true
+    },
+    {
+      "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
+      "url": "https://www.yna.co.kr/view/AKR20261224149600030",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-25T06:20:00+09:00",
+      "description": "(서울=연합뉴스) 김수연 기자 = 연초 품절 대란을 빚은 두바이쫀득쿠키(두쫀쿠)부터 연말 머랭롤까지 올 한 해에는 소비자들의 입맛을 사로잡은 디...",
+      "verified_feed": true
+    },
+    {
+      "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+      "url": "https://www.yna.co.kr/view/AKR20261223142600055",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-25T06:01:01+09:00",
+      "description": "[※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ...",
+      "verified_feed": true
+    },
+    {
+      "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
+      "url": "https://www.yna.co.kr/view/AKR20261224133300003",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-25T06:01:01+09:00",
+      "description": "(서울=연합뉴스) 임기창 기자 = 서울 강남3구(서초·강남·송파구)발 아파트값 약세가 지속되는 가운데 매매수급 지표도 서울 평균으로는 수요와 공...",
+      "verified_feed": true
+    },
+    {
+      "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+      "url": "https://www.yna.co.kr/view/AKR20261225006100072",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-25T05:32:07+09:00",
+      "description": "(뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 국제유가는 이란에 대한 즉각적인 군사 행동 가능성을 배제한 도널드 트럼프 미국 대통령의 발...",
+      "verified_feed": true
+    },
+    {
+      "title": "[인사] 우리금융그룹",
+      "url": "https://www.yna.co.kr/view/AKR20261224172000002",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-24T21:03:03+09:00",
+      "description": "[우리금융지주]",
+      "verified_feed": true
+    },
+    {
+      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"",
+      "url": "https://www.yna.co.kr/view/AKR20261224170600530",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-24T20:44:22+09:00",
+      "description": "(서울=연합뉴스) 옥성구 기자 = 정부가 국가자격시험에서 인공지능(AI)을 활용한 부정행위가 있었는지 전수조사하는 가운데 본격적인 검증 대상 8...",
+      "verified_feed": true
+    },
+    {
+      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+      "url": "https://www.yna.co.kr/view/AKR20261224170700002",
+      "source": "연합뉴스 경제",
+      "published": "2026-12-24T20:15:55+09:00",
+      "description": "(서울=연합뉴스) 배영경 기자 = 서울대학교병원이 카드결제 서비스를 위탁 운용한 외부 업체가 해킹되면서 환자 개인정보가 일부 유출된 것으로 나타...",
+      "verified_feed": true
+    },
     {
       "title": "금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)",
       "url": "https://www.yna.co.kr/view/AKR20261224142951002",
@@ -130,78 +202,6 @@
       "verified_feed": true
     },
     {
-      "title": "금양그린파워 \"강동그린에너지 주식 156억원에 추가취득\"",
-      "url": "https://www.yna.co.kr/view/AKR20261224144100008",
-      "source": "연합뉴스 경제",
-      "published": "2026-12-24T16:45:43+09:00",
-      "description": "(서울=연합뉴스) 코스닥 상장사 금양그린파워[282720]는 수소연료전지 관련 사업 업체 강동그린에너지의 주식 311만8천865주를 약 156억...",
-      "verified_feed": true
-    },
-    {
-      "title": "금융위 신임 금융정책국장에 이동훈 대변인",
-      "url": "https://www.yna.co.kr/view/AKR20261224142900002",
-      "source": "연합뉴스 경제",
-      "published": "2026-12-24T16:44:06+09:00",
-      "description": "(서울=연합뉴스) 배영경 기자 = 금융위원회는 24일 신임 금융정책국장으로 이동훈 대변인을 임명했다고 밝혔다.",
-      "verified_feed": true
-    },
-    {
-      "title": "국고채 금리 대체로 하락…3년물 연 3.456%",
-      "url": "https://www.yna.co.kr/view/AKR20261224142400008",
-      "source": "연합뉴스 경제",
-      "published": "2026-12-24T16:40:31+09:00",
-      "description": "(서울=연합뉴스) 24일 국고채 금리가 대체로 하락했다.",
-      "verified_feed": true
-    },
-    {
-      "title": "티맵모빌리티, 골드만삭스 품으로…6천억원에 인수",
-      "url": "https://www.yna.co.kr/view/AKR20261224137400017",
-      "source": "연합뉴스 경제",
-      "published": "2026-12-24T16:30:41+09:00",
-      "description": "(서울=연합뉴스) 김미정 기자 = 티맵모빌리티의 최대주주가 SK스퀘어에서 글로벌 투자회사 골드만삭스로 바뀐다.",
-      "verified_feed": true
-    },
-    {
-      "title": "금융 넘어 문화·창업 거점으로…iM뱅크 제2본점 10년",
-      "url": "https://www.yna.co.kr/view/AKR20261224137200053",
-      "source": "연합뉴스 경제",
-      "published": "2026-12-24T16:28:23+09:00",
-      "description": "(대구=연합뉴스) 한무선 기자 = iM뱅크 제2본점이 금융 업무 공간을 넘어 지역민을 위한 문화·교류 공간으로 활용되고 있다.",
-      "verified_feed": true
-    },
-    {
-      "title": "충북도, 중기부 '초기·도약 창업 패키지' 공모 선정",
-      "url": "https://www.yna.co.kr/view/AKR20261224132500064",
-      "source": "연합뉴스 경제",
-      "published": "2026-12-24T16:27:37+09:00",
-      "description": "(청주=연합뉴스) 전창해 기자 = 충북도는 중소벤처기업부 주관 '초기창업패키지·창업도약패키지' 공모사업 선정으로 국비 약 212억원을 확보했다고...",
-      "verified_feed": true
-    },
-    {
-      "title": "농협중앙회 이전 반발 확산…퇴직 임직원·농업계 \"철회하라\"",
-      "url": "https://www.yna.co.kr/view/AKR20261224126300030",
-      "source": "연합뉴스 경제",
-      "published": "2026-12-24T16:22:17+09:00",
-      "description": "(서울=연합뉴스) 한주홍 기자 = 정부가 농협중앙회를 전북으로 이전하겠다고 발표하자 농협 퇴직 임직원과 농업계가 잇따라 반대 입장을 밝혔다.",
-      "verified_feed": true
-    },
-    {
-      "title": "해수부, 저수온 예·경보 '주의' 단계 발령",
-      "url": "https://www.yna.co.kr/view/AKR20261224132100030",
-      "source": "연합뉴스 경제",
-      "published": "2026-12-24T16:20:04+09:00",
-      "description": "(서울=연합뉴스) 한주홍 기자 = 해양수산부는 24일 오후 3시를 기해 저수온 재난 예·경보 '주의' 단계를 발령했다고 밝혔다.",
-      "verified_feed": true
-    },
-    {
-      "title": "[인사] 금융위원회",
-      "url": "https://www.yna.co.kr/view/AKR20261224134800002",
-      "source": "연합뉴스 경제",
-      "published": "2026-12-24T16:17:55+09:00",
-      "description": "◇ 고위공무원 전보",
-      "verified_feed": true
-    },
-    {
       "title": "[제1055회] 최근 북한 시장의 물가환율 급등 배경과 시사점",
       "url": "https://www.bok.or.kr/portal/bbs/B0000217/view.do?nttId=11068127&menuNo=",
       "source": "한국은행",
@@ -215,30 +215,6 @@
       "source": "미국 연준",
       "published": "2026-12-21T21:00:00+00:00",
       "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "verified_feed": true
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "source": "미국 연준",
-      "published": "2026-12-17T20:30:00+00:00",
-      "description": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "verified_feed": true
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "source": "미국 연준",
-      "published": "2026-12-17T16:00:00+00:00",
-      "description": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "verified_feed": true
-    },
-    {
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "source": "미국 연준",
-      "published": "2026-12-17T16:00:00+00:00",
-      "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "verified_feed": true
     }
   ]
